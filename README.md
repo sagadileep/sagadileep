@@ -45,6 +45,8 @@ I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University,
 
 **Also:** [ME](https://github.com/sagadileep/ME), a small study that asks whether an AI can guess your choices and say why. You can [play it here](https://itsme-ai.streamlit.app).
 
+**Publication:** co-author of a [review on the risks of hydrogen storage and transportation](https://doi.org/10.1016/j.ecmx.2026.102059), Energy Conversion and Management: X, 2026.
+
 ## How I work
 
 - **Prediction first.** For my main experiments I write down what I expect before I see the result.
