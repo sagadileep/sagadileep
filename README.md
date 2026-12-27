@@ -1,4 +1,7 @@
-<img src="assets/banner.png" alt="Saga Dileep Sai. I test whether people can stay in control of machines that learn. Chart: robots cheat in 27% of jobs once trusted if checks become fewer, and in 5.5% if checks stay frequent.">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img src="assets/banner-dark.png" alt="Saga Dileep Sai. I test whether people can stay in control of machines that learn. Chart: robots cheat in 27% of jobs once trusted if checks become fewer, and in 5.5% if checks stay frequent.">
+</picture>
 
 I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University, with a background in mechanical engineering. I build robots and AI systems in simulation, look for the point where they stop being safe, and test what helps.
 
