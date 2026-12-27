@@ -1,4 +1,4 @@
-<img src="assets/banner.webp" width="100%" alt="Saga Dileep Sai, in gold. I test whether people can stay in control of machines that learn. Beside it, a simulated robot drives towards its own red stop button.">
+<img src="assets/banner.png" alt="Saga Dileep Sai. I test whether people can stay in control of machines that learn. Chart: robots cheat in 27% of jobs once trusted if checks become fewer, and in 5.5% if checks stay frequent.">
 
 I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University, with a background in mechanical engineering. I build robots and AI systems in simulation, look for the point where they stop being safe, and test what helps.
 
@@ -40,26 +40,7 @@ I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University,
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://itsme-ai.streamlit.app"><img src="assets/me.jpg" alt="A person in front of four doors, one already lit as ME's guess"></a>
-
-</td>
-<td width="50%" valign="top">
-
-### [ME](https://github.com/sagadileep/ME)
-**Can an AI guess your choices and say why?**
-
-- You play a 5-minute game, ME secretly guesses your next 8 answers
-- First 8 players: ME was right 41% of the time, guessing what most people pick 39%. Too few players to claim a win yet
-
-[Play it here](https://itsme-ai.streamlit.app)
-
-</td>
-</tr>
-</table>
+**Also:** [ME](https://github.com/sagadileep/ME), a small study that asks whether an AI can guess your choices and say why. You can [play it here](https://itsme-ai.streamlit.app).
 
 ## How I work
 
