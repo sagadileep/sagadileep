@@ -55,6 +55,6 @@ The question I asked my robots, now for a language model: *if an AI can reach it
 
 ## Get in touch
 
-I'm looking for research and work in **AI safety and robot safety**. Criticism is welcome too: open an issue in a project, or write to me on [LinkedIn](https://www.linkedin.com/in/dileep-saga-26b6a4247).
+Questions and criticism are welcome: open an issue in a project, or write to me on [LinkedIn](https://www.linkedin.com/in/dileep-saga-26b6a4247).
 
 <sub>Python, PyBullet, Stable-Baselines3, YOLO, OpenCV, scikit-learn, MATLAB. Everything above is simulation or recorded data, nothing here controls a real machine.</sub>
