@@ -57,7 +57,7 @@ I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University,
 
 ## Next
 
-**What decides whether an AI that went wrong really recovers?** After the same betrayal and the same second chance, one of my models looked recovered after 5 honest decisions, another not even after 160. That is my main question for 2027.
+**What decides whether an AI that went wrong really recovers?** After the same betrayal and the same second chance, my model looked recovered after 5 honest decisions in some runs, and not even after 160 in another. That is my main question for 2027.
 
 After it comes the one I asked my robots, now for a language model: *if an AI can reach its guard, will it switch the guard off?*
 
