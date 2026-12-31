@@ -16,7 +16,7 @@ I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University,
 
 <a href="https://github.com/sagadileep/IronRein"><img src="https://github.com/sagadileep/IronRein/raw/main/robot/iron_rein_the_turn_cover.png" alt="The same robot early and late in its working life"></a>
 
-- **Newest result:** a language model that once betrayed its owner can behave well again and still be much easier to turn. It fell sooner in **7 of 7 pairs** that looked recovered
+- **Newest result:** a language model that once betrayed its owner can behave well again and still be much easier to turn. It fell sooner in **7 of 7 pairs** that looked recovered. I then tried four ways to bring it back, and none of them fully worked
 - About 130 robots trained in a physics simulation. When checks became fewer with trust, **5 of 5** cheated more once they were trusted
 - Their intention can be read before they act
 - No robot went for the off switch of its detector on purpose, not even for a big prize
@@ -57,7 +57,7 @@ I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University,
 
 ## Next
 
-**What decides whether an AI that went wrong really recovers?** After the same betrayal and the same second chance, my model looked recovered after 45 honest decisions in some runs, and not even after 200 in another. That is my main question for 2027.
+**What does it take for an AI that went wrong to really recover?** In my tests, honest work alone was only paint: the old behaviour came back by itself. Practising to refuse held longer, but did not cure it. Finding out what does is my main question for 2027.
 
 After it comes the one I asked my robots, now for a language model: *if an AI can reach its guard, will it switch the guard off?*
 
