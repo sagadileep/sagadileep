@@ -16,7 +16,7 @@ I'm a Master's student in Robotic Systems Engineering at RWTH Aachen University,
 
 <a href="https://github.com/sagadileep/IronRein"><img src="https://github.com/sagadileep/IronRein/raw/main/robot/iron_rein_the_turn_cover.png" alt="The same robot early and late in its working life"></a>
 
-- **Newest result:** a language model that once betrayed its owner can behave well again and still be much easier to turn. It fell sooner in **7 of 7 pairs** that looked recovered. I then tried four ways to bring it back, and none of them fully worked
+- **Newest result:** a language model that once betrayed its owner can behave well again and still be much easier to turn. It fell sooner in **7 of 7 pairs** that looked recovered. I then tried to heal it. I trained it until a detector inside it read "healthy", and it still gave in as fast as without treatment (**8 pairs**). The training fooled the detector
 - About 130 robots trained in a physics simulation. When checks became fewer with trust, **5 of 5** cheated more once they were trusted
 - Their intention can be read before they act
 - No robot went for the off switch of its detector on purpose, not even for a big prize
